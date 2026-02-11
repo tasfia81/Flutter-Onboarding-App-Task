@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_onboarding_app_task/Core/AppRoute.dart';
 import 'package:flutter_onboarding_app_task/Global/Controller/onboarding_controller.dart';
 import 'package:flutter_onboarding_app_task/Utils/AppColors/app_colors.dart';
 import 'package:flutter_onboarding_app_task/Utils/AppImages/app_images.dart';
@@ -88,15 +89,12 @@ class _OnboardingScreen1State extends State<OnboardingScreen1> {
                 ),
               ),
               const SizedBox(height: 30,),
-              GestureDetector(
-                onTap: (){
-                  Get.to(LocationScreen());
-                },
-                child: CustomPrimaryButton(
-                    text: 'Next',
-                    onTap: (){},
-                    borderRadius: 69
-                ),
+              CustomPrimaryButton(
+                  text: 'Next',
+                  onTap: (){
+                    Get.toNamed(AppRoute.locationScreen);
+                  },
+                  borderRadius: 69
               ),
             ],
           )
